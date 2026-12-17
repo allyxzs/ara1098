@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" role="img" aria-label="Urban garden risk ranking">
+<rect width="880" height="410" fill="#170d06"/>
+<text x="40" y="48" font-family="monospace" font-size="24" font-weight="700" fill="#fff3e6">ARA 1098 — Garden risk ranking (weighted 0–10)</text>
+<text x="40" y="78" font-family="monospace" font-size="14" fill="#ffb37a">average 4.86 · 4 urgent actions · 2026-12-17</text>
+<text x="40" y="130" font-family="monospace" font-size="15" fill="#ffe8d6">Praça Central</text>
+<rect x="270" y="108" width="470" height="28" rx="14" fill="#ffffff" opacity="0.10"/>
+<rect x="270" y="108" width="310.2" height="28" rx="14" fill="#ff8a3d"/>
+<text x="756" y="129" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">6.60</text>
+<text x="270" y="154" font-family="monospace" font-size="12" fill="#d9a878">high · dominant: theft</text>
+<text x="40" y="186" font-family="monospace" font-size="15" fill="#ffe8d6">Beco Verde</text>
+<rect x="270" y="164" width="470" height="28" rx="14" fill="#ffffff" opacity="0.10"/>
+<rect x="270" y="164" width="290.0" height="28" rx="14" fill="#ff8a3d"/>
+<text x="756" y="185" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">6.17</text>
+<text x="270" y="210" font-family="monospace" font-size="12" fill="#d9a878">high · dominant: soil</text>
+<text x="40" y="242" font-family="monospace" font-size="15" fill="#ffe8d6">Rooftop Aurora</text>
+<rect x="270" y="220" width="470" height="28" rx="14" fill="#ffffff" opacity="0.10"/>
+<rect x="270" y="220" width="257.1" height="28" rx="14" fill="#ffd23d"/>
+<text x="756" y="241" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">5.47</text>
+<text x="270" y="266" font-family="monospace" font-size="12" fill="#d9a878">moderate · dominant: pests</text>
+<text x="40" y="298" font-family="monospace" font-size="15" fill="#ffe8d6">Escola Girassol</text>
+<rect x="270" y="276" width="470" height="28" rx="14" fill="#ffffff" opacity="0.10"/>
+<rect x="270" y="276" width="175.3" height="28" rx="14" fill="#ffd23d"/>
+<text x="756" y="297" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">3.73</text>
+<text x="270" y="322" font-family="monospace" font-size="12" fill="#d9a878">moderate · dominant: drought</text>
+<text x="40" y="354" font-family="monospace" font-size="15" fill="#ffe8d6">Quintal Coletivo</text>
+<rect x="270" y="332" width="470" height="28" rx="14" fill="#ffffff" opacity="0.10"/>
+<rect x="270" y="332" width="109.5" height="28" rx="14" fill="#7dd87d"/>
+<text x="756" y="353" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">2.33</text>
+<text x="270" y="378" font-family="monospace" font-size="12" fill="#d9a878">low · dominant: drought</text>
+</svg>
