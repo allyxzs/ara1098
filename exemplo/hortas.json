@@ -1,0 +1,14 @@
+{
+  "gardens": [
+    {"name": "Rooftop Aurora", "area_m2": 120, "crops": "tomato, basil",
+     "risks": {"pests": 8.0, "soil": 3.0, "drought": 7.5, "theft": 2.0}},
+    {"name": "Beco Verde", "area_m2": 45, "crops": "lettuce, herbs",
+     "risks": {"pests": 5.5, "soil": 8.5, "drought": 4.0, "theft": 6.5}},
+    {"name": "Escola Girassol", "area_m2": 200, "crops": "beans, corn",
+     "risks": {"pests": 4.0, "soil": 2.5, "drought": 5.0, "theft": 3.5}},
+    {"name": "Praça Central", "area_m2": 320, "crops": "kale, carrot",
+     "risks": {"pests": 6.5, "soil": 6.0, "drought": 6.0, "theft": 9.0}},
+    {"name": "Quintal Coletivo", "area_m2": 85, "crops": "pepper, mint",
+     "risks": {"pests": 2.5, "soil": 2.0, "drought": 3.0, "theft": 1.5}}
+  ]
+}
